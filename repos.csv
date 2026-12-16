@@ -1,3 +1,2 @@
 ghes_org,ghes_repo,repo_url,repo_size_MB,github_org,github_repo,gh_repo_visibility,reviewer
-test,LibreChat,https://antgrutta-07mubd.ghe-test.com/test/LibreChat,130.82,ghes-ghec-org,test-july-28-1,public,sandeepmuthyala27
-ghes-factory-demo,solar-system,https://antgrutta-07mubd.ghe-test.com/ghes-factory-demo/solar-system,2.02,ghes-ghec-org,solar-system-july-28-1,public,sandeepmuthyala27
+migration-poc,POC-MIGRATION,https://ghes.msft-factory.github-apps.io/migration-poc/POC-MIGRATION,130.82,ghes-ghec-org,poc-migration,public,sandeepmuthyala27
