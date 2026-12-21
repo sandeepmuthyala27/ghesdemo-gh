@@ -1,2 +1,3 @@
 ghes_org,ghes_repo,repo_url,repo_size_MB,github_org,github_repo,gh_repo_visibility,reviewer
-migration-poc,POC-MIGRATION,https://ghes.msft-factory.github-apps.io/migration-poc/POC-MIGRATION,130.82,ghes-ghec-org,poc-migration,public,sandeepmuthyala27
+migration-poc,solar-system,https://ghes.msft-factory.github-apps.io/migration-poc/solar-system,130.82,ghes-ghec-org,solar-system21-12,public,sandeepmuthyala27
+migration-poc,solar-system,https://ghes.msft-factory.github-apps.io/migration-poc/calotracker,130.82,ghes-ghec-org,calotracker21-12,public,sandeepmuthyala27
